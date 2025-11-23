@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8">
+  <title> ezebi jebt</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      text-align: center;
+      background: #fff0f5;
+      padding-top: 80px;
+    }
+    .card{
+      background:white;
+      padding:30px;
+      display:inline-block;
+      border-radius:16px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.1);
+    }
+    h1{ color:#333 }
+    a{
+      display:inline-block;
+      margin-top:20px;
+      padding:12px 20px;
+      background:#ff6b9a;
+      color:white;
+      text-decoration:none;
+      border-radius:12px;
+      font-weight:bold;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>ezebi jebt: <span id="score"></span></h1>
+    <a href="index.html"> arj3 arj3 naik</a>
+  </div>
+
+  <script>
+    // جلب النتيجة من الرابط
+    const params = new URLSearchParams(window.location.search);
+    document.getElementById('score').textContent = params.get("score") || 0;
+  </script>
+
+</body>
+</html>

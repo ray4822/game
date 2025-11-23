@@ -1,0 +1,199 @@
+/* إعدادات أساسية للتجاوب */
+body {
+  margin: 0;
+  padding: 0;
+  background: #fff6fb;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* الحاوية الرئيسية */
+.container {
+  width: 100%;
+  max-width: 480px;  /* مناسب للهاتف */
+  margin: 0 auto;
+  padding: 16px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+}
+
+/* منطقة اللعبة */
+.game-area {
+  width: 100%;
+  height: 60vh;       /* تملأ أغلب الشاشة */
+  max-height: 500px;  /* حد أعلى */
+  background: #ffeef7;
+  border-radius: 14px;
+  position: relative;
+  overflow: hidden;
+  border: 2px solid #ffdde9;
+}
+
+/* صور العناصر (بدل القلوب) */
+.heart-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+/* أزرار الهاتف */
+button {
+  font-size: 18px;
+  padding: 14px;
+  width: 100%;
+  border-radius: 14px;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+/* تحسين المظهر على الشاشات الصغيرة جداً */
+@media (max-width: 360px) {
+  h1 { font-size: 20px; }
+  .subtitle { font-size: 14px; }
+  .info-bar { font-size: 14px; }
+  button { font-size: 16px; padding: 12px; }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+:root{
+  --bg: #fcf8ff;
+  --card: #ffffff;
+  --accent: #ff6b9a;
+  --muted: #777;
+  --shadow: 0 8px 20px rgba(15,15,15,0.08);
+  --radius: 16px;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  background: linear-gradient(180deg,#fff 0%, #f7eef6 100%);
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:24px;
+  color:#222;
+}
+
+.container{
+  width:100%;
+  max-width:920px;
+  background:var(--card);
+  border-radius:var(--radius);
+  padding:20px;
+  box-shadow:var(--shadow);
+}
+
+header{ text-align:center; margin-bottom:12px }
+h1{ font-size:28px; margin-bottom:6px; color:#222 }
+.subtitle{ color:var(--muted) }
+
+.info-bar{
+  display:flex;
+  gap:18px;
+  justify-content:center;
+  align-items:center;
+  margin-bottom:14px;
+  font-weight:600;
+  color:#333;
+}
+
+.game-area{
+  height:420px;
+  background: linear-gradient(180deg,#fff 0%, #fff6fb 100%);
+  border-radius:12px;
+  padding:12px;
+  position:relative;
+  overflow:hidden;
+  border:1px solid rgba(0,0,0,0.04);
+  display:block;
+}
+
+/* Heart style */
+.heart{
+  position:absolute;
+  width:56px;
+  height:56px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:28px;
+  cursor:pointer;
+  user-select:none;
+  transform-origin:center;
+  transition:transform 120ms ease, opacity 200ms ease;
+  will-change:transform,opacity;
+  filter:drop-shadow(0 6px 12px rgba(255,107,154,0.12));
+}
+
+.heart:active{ transform:scale(0.9) rotate(-6deg) }
+.heart.pop { animation:pop .35s ease forwards }
+@keyframes pop { 0%{transform:scale(0)} 60%{transform:scale(1.05)} 100%{transform:scale(1)} }
+
+.controls{
+  display:flex;
+  gap:12px;
+  justify-content:center;
+  margin-top:14px;
+  align-items:center;
+}
+
+button{
+  background:var(--accent);
+  color:white;
+  border:none;
+  padding:10px 18px;
+  border-radius:12px;
+  font-weight:600;
+  cursor:pointer;
+  box-shadow:0 6px 14px rgba(255,107,154,0.12);
+}
+
+button.secondary{
+  background:transparent;
+  color:var(--muted);
+  border:1px solid rgba(0,0,0,0.06);
+  box-shadow:none;
+}
+
+footer{ text-align:center; margin-top:10px; color:var(--muted) }
+
+/* small screens */
+@media (max-width:520px){
+  .game-area{ height:320px; }
+  .heart{ width:46px; height:46px; font-size:22px }
+}
+.heart-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none; /* حتى لا تمنع الضغط */
+  border-radius: 50%;   /* اختياري: يجعل الشكل دائري أكثر */
+}
+@media (max-width: 768px) {
+  .game-area {
+    height: 70vh; /* يأخذ أغلب الشاشة */
+  }
+}
